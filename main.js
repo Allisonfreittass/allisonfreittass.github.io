@@ -26,7 +26,7 @@
       'cta.live': 'Ver funcionando', 'cta.code': 'Código', 'cta.contracts': 'Contratos', 'cta.ui': 'Interface',
       'road.title': 'Roteiro',
       'road.note': 'Fases 0 a 6 e 9 construídas. Fases 7 e 8 vêm a seguir.',
-      'road.aria': 'Fases do Visão',
+      'road.aria': 'Fases do V.I.S.A.O.',
       'road.built': 'construída', 'road.next': 'a seguir',
       'col.title': 'Coleção', 'col.all': 'Todo o código está aberto no GitHub',
       'p.auris.kind': 'App desktop, áudio e LLM',
@@ -78,7 +78,7 @@
       'cta.live': 'See it live', 'cta.code': 'Code', 'cta.contracts': 'Contracts', 'cta.ui': 'Interface',
       'road.title': 'Roadmap',
       'road.note': 'Phases 0 to 6 and 9 are built. Phases 7 and 8 come next.',
-      'road.aria': 'Visão phases',
+      'road.aria': 'V.I.S.A.O. phases',
       'road.built': 'built', 'road.next': 'next',
       'col.title': 'Collection', 'col.all': 'All the code is open on GitHub',
       'p.auris.kind': 'Desktop app, audio and LLM',
@@ -116,7 +116,7 @@
 
   let lang = store.get('lang') || ((navigator.language || 'pt').toLowerCase().startsWith('pt') ? 'pt' : 'en');
 
-  /* ---------- Roteiro do Visão ---------- */
+  /* ---------- Roteiro do V.I.S.A.O. ---------- */
   const BUILT = [0, 1, 2, 3, 4, 5, 6, 9];
   function renderPhases() {
     const ol = document.querySelector('.phases');
