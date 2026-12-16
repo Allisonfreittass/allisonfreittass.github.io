@@ -1,179 +1,243 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-i18n="meta.title">Allison Freitas, engenheiro de software</title>
-<meta name="description" data-i18n-content="meta.desc" content="Engenheiro de software full-stack. APIs em produção, integrações com ERPs e agentes de IA com memória.">
-<meta name="theme-color" content="#050505">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="canonical" href="https://allisonfreittass.github.io/">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://allisonfreittass.github.io/">
-<meta property="og:site_name" content="Allison Freitas">
-<meta property="og:title" content="Allison Freitas, engenheiro de software">
-<meta property="og:description" content="Sistemas que continuam rodando quando ninguém está olhando: V.I.S.A.O., Auris, um emulador de Game Boy em Go e mais.">
-<meta property="og:image" content="https://github.com/Allisonfreittass.png">
-<meta name="twitter:card" content="summary">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono&display=swap">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<a class="skip" href="#conteudo" data-i18n="skip">Pular para o conteúdo</a>
-
-<section id="inicio" class="hero">
-  <canvas class="hero-canvas" aria-hidden="true"></canvas>
-  <header class="topbar wrap">
-    <a href="#inicio" class="mono-mark">AF</a>
-    <nav aria-label="Seções" data-i18n-aria="nav.aria" class="nav">
-      <a href="#visao">V.I.S.A.O.</a>
-      <a href="#colecao" data-i18n="nav.colecao">Coleção</a>
-      <a href="#percurso" data-i18n="nav.percurso">Percurso</a>
-      <a href="#contato" data-i18n="nav.contato">Contato</a>
-    </nav>
-    <div class="lang" role="group" aria-label="Idioma" data-i18n-aria="lang.aria">
-      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
-      <span aria-hidden="true">/</span>
-      <button type="button" data-lang="en" aria-pressed="false">EN</button>
-    </div>
-  </header>
-  <div class="hero-body wrap" id="conteudo">
-    <div class="hero-main">
-      <h1 class="display rise d1">Allison<br>Freitas</h1>
-      <p class="lead rise d2" data-i18n="hero.lead">Engenheiro de software. Construo sistemas que continuam rodando quando ninguém está olhando: APIs em produção, integrações com ERPs e agentes de IA com memória.</p>
-      <div class="actions rise d3">
-        <a class="btn-solid" href="#colecao" data-i18n="hero.cta">Ver a coleção</a>
-        <a class="btn-link" href="Allison_Freitas_Engenheiro_Software_CV_PT.pdf" data-i18n-href="cv.file" target="_blank" rel="noopener noreferrer" data-i18n="hero.cv">Baixar currículo (PDF)</a>
+  <head>
+    <title>Allison Freitas | Engenheiro de software</title>
+    <meta
+      name="description"
+      content="Portfólio de Allison Freitas, desenvolvedor full-stack na F2 Tecnologia. APIs, integrações com ERPs e agentes de IA."
+    />
+    <link rel="canonical" href="https://allisonfreittass.github.io/" />
+    <link rel="icon" href="favicon.svg" />
+    <meta property="og:title" content="Allison Freitas | Software Engineer" />
+    <meta
+      property="og:image"
+      content="https://allisonfreittass.github.io/banner.png"
+    />
+    <meta property="og:type" content="website" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <strong class="brand">af<span>.</span></strong>
+      <nav>
+        <a class="" href="#visao"
+          ><span class="text" data-en="Projects">Projetos</span></a
+        ><a class="" href="#percurso"
+          ><span class="text" data-en="Experience">Experiência</span></a
+        ><a class="" href="#sobre"
+          ><span class="text" data-en="About">Sobre</span></a
+        >
+      </nav>
+      <aside>
+        <button lang="pt" aria-pressed="true">PT</button> /
+        <button lang="en" aria-pressed="false">EN</button
+        ><a class="pill" href="#contato"
+          ><span class="text" data-en="Contact ↗">Contato ↗</span></a
+        >
+      </aside>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="left">
+          <div class="role">
+            <em></em>
+            <span class="text" data-en="SOFTWARE ENGINEER"
+              >ENGENHEIRO DE SOFTWARE</span
+            >
+          </div>
+          <h1>Allison<br />Freitas<span>.</span></h1>
+          <p>
+            <span
+              class="text"
+              data-en="I’m a full-stack developer at F2 Tecnologia. I build APIs, integrate systems and explore how AI agents remember past conversations."
+              >Sou desenvolvedor full-stack na F2 Tecnologia. Crio APIs, integro
+              sistemas e exploro a memória de agentes de IA.</span
+            >
+          </p>
+          <div class="actions">
+            <a class="pill" href="#visao"
+              ><span class="text" data-en="View projects　 ↓"
+                >Ver projetos　 ↓</span
+              ></a
+            ><a
+              download
+              href="Allison_Freitas_Engenheiro_Software_CV_PT.pdf"
+              id="cv"
+              ><span class="text" data-en="Résumé">Currículo</span>
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+              >
+                <path d="M12 3v13m-5-5 5 5 5-5M4 16v5h16v-5" /></svg
+            ></a>
+          </div>
+        </div>
+        <div class="art">
+          <img alt="" src="knot.webp" fetchpriority="high" /><button
+            hidden
+            id="pause"
+            aria-label="Pausar animação"
+          >
+            Ⅱ
+          </button>
+        </div>
+      </section>
+      <div class="info">
+        <div>
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.7"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <ellipse cx="12" cy="12" rx="4" ry="10" />
+            <path d="M2 12h20" />
+          </svg>
+          <span class="text" data-en="Varginha, MG · Brazil"
+            >Varginha, MG · Brasil</span
+          >
+        </div>
+        <div>
+          <a class="" href="https://github.com/Allisonfreittass">GitHub ↗</a
+          ><a class="" href="https://www.linkedin.com/in/allisonfreittass/"
+            >LinkedIn ↗</a
+          ><a class="" href="mailto:allisonfreittass@gmail.com">E-mail ↗</a>
+        </div>
       </div>
-    </div>
-    <div class="clock rise d3">
-      <p class="muted small" data-i18n="hero.now">Agora em Varginha, MG</p>
-      <p class="clock-time" data-clock>--:--</p>
-    </div>
-  </div>
-</section>
-
-<section class="stats wrap" aria-label="Em números" data-i18n-aria="stats.aria">
-  <div><p class="num">2</p><p class="cap" data-i18n="stats.1">APIs REST em produção na F2 Tecnologia</p></div>
-  <div><p class="num">6</p><p class="cap" data-i18n="stats.2">sistemas open-source próprios</p></div>
-  <div><p class="num">498<span class="accent">/</span>500</p><p class="cap" data-i18n="stats.3">opcodes SM83 validados no emulador de Game Boy</p></div>
-  <div><p class="num">2022</p><p class="cap" data-i18n="stats.4">o ano em que comecei a programar</p></div>
-</section>
-
-<section id="visao" class="visao wrap">
-  <div class="visao-text">
-    <p class="kicker" data-i18n="visao.kicker">A peça principal</p>
-    <h2 class="display-xl">V.I.S.A.O.</h2>
-    <p class="lead" data-i18n="visao.desc">Uma arquitetura cognitiva persistente em volta de um LLM substituível: memória autobiográfica curada, busca guiada por incerteza, reflexão e metas que sobrevivem entre conversas. Pesquisa pessoal, em construção desde 2026.</p>
-    <dl class="specs">
-      <dt data-i18n="visao.dt1">Back-end</dt><dd class="code">Python 3.12, FastAPI, PostgreSQL, Alembic</dd>
-      <dt data-i18n="visao.dt2">Interface</dt><dd class="code">React, Vite</dd>
-      <dt data-i18n="visao.dt3">Execução</dt><dd class="code">Docker</dd>
-    </dl>
-    <a class="btn-line" href="https://github.com/Allisonfreittass/visao" target="_blank" rel="noopener noreferrer" data-i18n="visao.cta">Ver o repositório</a>
-  </div>
-  <div class="roadmap">
-    <h3 class="h3" data-i18n="road.title">Roteiro</h3>
-    <p class="muted small" data-i18n="road.note">Fases 0 a 6 e 9 construídas. Fases 7 e 8 vêm a seguir.</p>
-    <div class="string">
-      <ol aria-label="Fases do V.I.S.A.O." data-i18n-aria="road.aria" class="phases"></ol>
-    </div>
-  </div>
-</section>
-
-<section id="colecao" class="section wrap">
-  <div class="section-head">
-    <h2 class="display-l" data-i18n="col.title">Coleção</h2>
-    <a class="btn-link" href="https://github.com/Allisonfreittass" target="_blank" rel="noopener noreferrer" data-i18n="col.all">Todo o código está aberto no GitHub</a>
-  </div>
-  <div class="pieces">
-    <article class="piece">
-      <h3>Auris</h3>
-      <div><p class="kind" data-i18n="p.auris.kind">App desktop, áudio e LLM</p><p data-i18n="p.auris.desc">Copiloto para calls de vendas: transcreve localmente e entrega resumo, próximos passos e rascunho de follow-up.</p><p class="piece-links"><a href="https://auris-landing.pages.dev/" target="_blank" rel="noopener noreferrer" data-i18n="cta.live">Ver funcionando</a><a href="https://github.com/Allisonfreittass/AURIS" target="_blank" rel="noopener noreferrer" data-i18n="cta.code">Código</a></p></div>
-      <p class="code muted">Electron, React, Python, faster-whisper, Claude</p>
-    </article>
-    <article class="piece">
-      <h3>Game Boy</h3>
-      <div><p class="kind" data-i18n="p.gb.kind">Emulador em Go</p><p data-i18n="p.gb.desc">Emulador DMG com CPU SM83 completa, PPU fiel ao pixel, áudio de 4 canais e saves com bateria.</p><p class="piece-links"><a href="https://github.com/Allisonfreittass/gameboy" target="_blank" rel="noopener noreferrer" data-i18n="cta.code">Código</a></p></div>
-      <p class="code muted" data-i18n="p.gb.tech">Go, Ebitengine, MBC1/2/3/5, testes Blargg</p>
-    </article>
-    <article class="piece">
-      <h3>Thoth AI</h3>
-      <div><p class="kind" data-i18n="p.thoth.kind">SaaS com LLM</p><p data-i18n="p.thoth.desc">Converse e treine sobre os seus próprios documentos, com RAG ancorado em fontes, fine-tuning assíncrono e cobrança via Stripe.</p><p class="piece-links"><a href="https://github.com/Allisonfreittass/thothai-web" target="_blank" rel="noopener noreferrer" data-i18n="cta.code">Código</a></p></div>
-      <p class="code muted">Next.js 14, FastAPI, PostgreSQL, Stripe</p>
-    </article>
-    <article class="piece">
-      <h3>MyBlock</h3>
-      <div><p class="kind" data-i18n="p.myblock.kind">Web3 para aluguel de imóveis</p><p data-i18n="p.myblock.desc">Contratos de aluguel executados em Solidity, com multa de 10% por atraso e rescisão automática.</p><p class="piece-links"><a href="https://github.com/Allisonfreittass/myblock-backend" target="_blank" rel="noopener noreferrer" data-i18n="cta.contracts">Contratos</a><a href="https://github.com/Allisonfreittass/myblock-frontend" target="_blank" rel="noopener noreferrer" data-i18n="cta.ui">Interface</a></p></div>
-      <p class="code muted">Solidity, Hardhat, Node, Vue 3, Ethers.js</p>
-    </article>
-    <article class="piece">
-      <h3>Webhook-Go</h3>
-      <div><p class="kind" data-i18n="p.webhook.kind">Infraestrutura, em andamento</p><p data-i18n="p.webhook.desc">Gateway de webhooks self-hosted que grava cada evento de forma atômica antes de responder. Worker de reentrega a caminho.</p><p class="piece-links"><a href="https://github.com/Allisonfreittass/webhook-go" target="_blank" rel="noopener noreferrer" data-i18n="cta.code">Código</a></p></div>
-      <p class="code muted">Go, net/http, PostgreSQL, pgx</p>
-    </article>
-  </div>
-</section>
-
-<section id="percurso" class="section wrap">
-  <h2 class="display-l spaced" data-i18n="per.title">Percurso</h2>
-  <div class="string">
-    <ol class="timeline">
-      <li>
-        <span class="pearl" aria-hidden="true"></span>
-        <p class="date" data-i18n="per.1.date">2022 a 2025</p>
-        <h3 class="h3" data-i18n="per.1.title">Ciência da Computação</h3>
-        <p class="muted small" data-i18n="per.1.desc">Bacharelado concluído no UNIS-MG.</p>
-      </li>
-      <li>
-        <span class="pearl" aria-hidden="true"></span>
-        <p class="date" data-i18n="per.2.date">mar 2025 até hoje</p>
-        <h3 class="h3">F2 Tecnologia</h3>
-        <p class="muted small" data-i18n="per.2.desc">Full-Stack Engineer. Duas APIs REST em produção com webhooks ligando a plataforma a ERPs, deploy em Cloudflare Workers e Pages, automações com n8n e LLMs.</p>
-      </li>
-      <li>
-        <span class="pearl pearl-open" aria-hidden="true"></span>
-        <p class="date" data-i18n="per.3.date">a seguir</p>
-        <h3 class="h3" data-i18n="per.3.title">Europa</h3>
-        <p class="muted small" data-i18n="per.3.desc">Aberto a realocação para a Holanda e a União Europeia.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="section wrap stack" aria-labelledby="pilha">
-  <h2 id="pilha" class="display-m" data-i18n="stack.title">Com o que eu trabalho</h2>
-  <dl class="specs specs-wide">
-    <dt data-i18n="stack.1">Linguagens</dt><dd>TypeScript, Python, Go, Solidity, SQL</dd>
-    <dt data-i18n="stack.2">Back-end e dados</dt><dd>Node, FastAPI, PostgreSQL, MongoDB</dd>
-    <dt data-i18n="stack.3">Front-end e desktop</dt><dd>React, Next.js, Vue, Electron</dd>
-    <dt data-i18n="stack.4">Infra e automação</dt><dd>Docker, Cloudflare, n8n</dd>
-    <dt data-i18n="stack.5">IA</dt><dd>Anthropic, OpenAI</dd>
-    <dt data-i18n="stack.6">Idiomas</dt><dd data-i18n="stack.6v">Português nativo, inglês fluente</dd>
-  </dl>
-</section>
-
-<section id="contato" class="section wrap contact">
-  <div class="contact-grid">
-    <div class="contact-text">
-      <h2 class="display-contact" data-i18n="ct.title">Tem um sistema que precisa rodar sem supervisão?</h2>
-      <p class="lead" data-i18n="ct.lead">Me conte o que ele precisa fazer.</p>
-    </div>
-    <ul class="links">
-      <li><a href="https://linkedin.com/in/allisonfreittass" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span class="muted">in/allisonfreittass</span></a></li>
-      <li><a href="https://github.com/Allisonfreittass" target="_blank" rel="noopener noreferrer"><span>GitHub</span><span class="muted">Allisonfreittass</span></a></li>
-      <li><a href="https://instagram.com/allisonfreittass" target="_blank" rel="noopener noreferrer"><span>Instagram</span><span class="muted">@allisonfreittass</span></a></li>
-      <li><a href="Allison_Freitas_Engenheiro_Software_CV_PT.pdf" data-i18n-href="cv.file" target="_blank" rel="noopener noreferrer"><span data-i18n="ct.cv">Currículo</span><span class="muted" data-i18n="ct.cvnote">PDF, em português</span></a></li>
-    </ul>
-  </div>
-  <footer class="footer">
-    <p data-i18n="ft.made">© 2026 Allison Freitas. Escrito à mão em HTML, CSS e JavaScript.</p>
-    <p class="italic" data-i18n="ft.song">Trilha da madrugada: Pearls, de Sade.</p>
-  </footer>
-</section>
-
-<script src="main.js"></script>
-</body>
+      <section class="work" id="visao">
+        <div id="colecao"></div>
+        <div class="heading">
+          <h2>
+            <span class="text" data-en="Selected projects"
+              >Projetos selecionados</span
+            ><span>.</span>
+          </h2>
+          <a
+            class=""
+            href="https://github.com/Allisonfreittass?tab=repositories"
+            ><span class="text" data-en="All on GitHub ↗"
+              >Todos no GitHub ↗</span
+            ></a
+          >
+        </div>
+        <div class="cards">
+          <article>
+            <div class="cover" aria-hidden="true">
+              <canvas></canvas><strong>V.I.S.A.O.</strong>
+            </div>
+            <h3>
+              <a class="" href="https://github.com/Allisonfreittass/visao"
+                >V.I.S.A.O. ↗</a
+              >
+            </h3>
+            <p>
+              <span
+                class="text"
+                data-en="An agent that keeps memories and goals across conversations, even when the language model changes."
+                >Um agente que mantém lembranças e objetivos entre conversas,
+                mesmo quando o modelo de linguagem muda.</span
+              >
+            </p>
+            <small>Python　 FastAPI　 PostgreSQL</small>
+          </article>
+          <article>
+            <div class="cover" aria-hidden="true">
+              <canvas></canvas><strong>Auris</strong>
+            </div>
+            <h3>
+              <a class="" href="https://github.com/Allisonfreittass/AURIS"
+                >Auris ↗</a
+              >
+            </h3>
+            <p>
+              <span
+                class="text"
+                data-en="A sales copilot that transcribes meetings locally, summarizes the conversation and drafts a follow-up email."
+                >Um copiloto de vendas que transcreve reuniões localmente,
+                resume a conversa e prepara o e-mail de retorno.</span
+              >
+            </p>
+            <small>Electron　 React　 Python</small>
+          </article>
+          <article>
+            <div class="cover" aria-hidden="true">
+              <canvas></canvas><strong>GAME BOY</strong>
+            </div>
+            <h3>
+              <a class="" href="https://github.com/Allisonfreittass/gameboy"
+                >Game Boy ↗</a
+              >
+            </h3>
+            <p>
+              <span
+                class="text"
+                data-en="A Go emulator with four-channel audio and 498 of 500 SM83 opcodes validated."
+                >Emulador em Go com áudio de quatro canais e 498 dos 500 opcodes
+                da CPU SM83 validados.</span
+              >
+            </p>
+            <small>Go　 Ebitengine</small>
+          </article>
+        </div>
+      </section>
+      <section class="experience" id="percurso">
+        <h2>
+          <span class="text" data-en="Experience">Experiência</span
+          ><span>.</span>
+        </h2>
+        <div>
+          <h3>F2 Tecnologia</h3>
+          <small
+            >Full-stack Engineer　 /　
+            <span class="text" data-en="Mar 2025 – present"
+              >mar 2025 – hoje</span
+            ></small
+          >
+          <p>
+            <span
+              class="text"
+              data-en="I build and maintain two production REST APIs. I connect ERP systems through webhooks and automate workflows with n8n and language models."
+              >Desenvolvo e mantenho duas APIs REST em produção. Uso webhooks
+              para integrar ERPs e automatizo fluxos com n8n e modelos de
+              linguagem.</span
+            >
+          </p>
+        </div>
+      </section>
+      <section class="experience" id="sobre">
+        <h2>
+          <span class="text" data-en="About me">Sobre mim</span><span>.</span>
+        </h2>
+        <div>
+          <p>
+            <span
+              class="text"
+              data-en="I started coding in 2022 and earned my Computer Science degree from UNIS-MG in 2025. I live in Varginha, Brazil, and I’m open to relocating to Europe, especially the Netherlands."
+              >Comecei a programar em 2022 e me formei em Ciência da Computação
+              pelo UNIS-MG em 2025. Hoje moro em Varginha e estou aberto a
+              oportunidades na Europa, especialmente nos Países Baixos.</span
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer id="contato">
+      <a href="mailto:allisonfreittass@gmail.com"
+        ><h2>
+          <span class="text" data-en="Get in touch">Vamos conversar?</span> ↗
+        </h2>
+        <div>allisonfreittass@gmail.com</div></a
+      >
+    </footer>
+    <script src="main.js"></script>
+  </body>
 </html>
