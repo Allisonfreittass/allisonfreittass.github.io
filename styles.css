@@ -554,88 +554,17 @@ aside button {
   font-size: 14px;
   gap: 5px;
 }
-.nobi .cover {
-  background:
-    radial-gradient(ellipse 95% 52% at 80% 132%, #86c55e 99%, transparent 100%),
-    radial-gradient(ellipse 90% 52% at 5% 122%, #a6d880 99%, transparent 100%),
-    linear-gradient(#a9dcf5, #eefbff);
-  gap: 14px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-direction: column;
+.cards article {
+  min-width: 0;
 }
-.nobi img {
-  border-radius: 24%;
-  width: 36%;
+.cover.poster {
+  display: block;
+  width: 100%;
+  max-width: 100%;
   height: auto;
-  box-shadow:
-    0 10px 22px #24534226,
-    0 0 0 2px #ffffffa6;
-}
-.nobi strong {
-  color: #173e35;
-  line-height: 1.05;
-  font-weight: 850;
-}
-.tba .cover {
-  background:
-    repeating-radial-gradient(
-      ellipse at -20% 110%,
-      transparent 0 3%,
-      #cda67266 3.2% 3.45%,
-      transparent 3.6% 5%
-    ),
-    #352016;
-}
-.tba .cover:before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse, #352016 0 24%, transparent 70%);
-}
-.tba strong {
-  font-family: Georgia, serif;
-  font-weight: 400;
-  color: #f3ede1;
-}
-.myblock .cover {
-  background:
-    linear-gradient(
-      30deg,
-      #ffffff18 12%,
-      transparent 12.5% 87%,
-      #ffffff18 87.5%
-    ),
-    linear-gradient(
-      150deg,
-      #ffffff18 12%,
-      transparent 12.5% 87%,
-      #ffffff18 87.5%
-    ),
-    linear-gradient(
-        30deg,
-        #ffffff18 12%,
-        transparent 12.5% 87%,
-        #ffffff18 87.5%
-      )
-      26px 45px,
-    linear-gradient(
-        150deg,
-        #ffffff18 12%,
-        transparent 12.5% 87%,
-        #ffffff18 87.5%
-      )
-      26px 45px,
-    linear-gradient(60deg, #07226866 25%, transparent 25% 75%, #07226866 75%),
-    linear-gradient(135deg, #1357ed, #20238a);
-  background-size:
-    52px 90px,
-    52px 90px,
-    52px 90px,
-    52px 90px,
-    52px 90px,
-    cover;
+  flex: none;
+  object-fit: contain;
+  object-position: center;
 }
 @media (max-width: 760px) {
   .info {
