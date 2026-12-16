@@ -682,3 +682,42 @@ aside button {
     padding-top: 8px;
   }
 }
+.entry + .entry {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: var(--line);
+}
+.entry small {
+  display: block;
+  font: 500 15px/1.55 DM;
+  color: #203bf2;
+  margin: 5px 0 0;
+}
+.entry p,
+.entry ul {
+  margin-top: 12px;
+}
+.entry ul {
+  padding-left: 1.15em;
+  color: #4e5260;
+  font-size: clamp(16px, 1.22vw, 21px);
+  font-weight: 420;
+  line-height: 1.55;
+}
+.entry li + li {
+  margin-top: 12px;
+}
+.entry li::marker {
+  color: var(--blue);
+}
+@media (min-width: 761px) and (max-width: 1100px) {
+  nav {
+    margin-left: 0;
+    gap: 13px;
+    font-size: 14px;
+  }
+  aside .pill {
+    padding-inline: 14px;
+    margin-left: 6px;
+  }
+}
