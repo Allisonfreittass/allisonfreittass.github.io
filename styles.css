@@ -173,7 +173,7 @@ h2 {
 .cards {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 1.6vw;
+  gap: 3.5vw 1.6vw;
 }
 .cover {
   position: relative;
@@ -198,7 +198,7 @@ canvas {
   font-size: 1.8vw;
   letter-spacing: 0.16em;
 }
-.cards article:last-child strong {
+.cards article.gameboy strong {
   font: italic 900 2.7vw Arial;
   letter-spacing: -0.08em;
   color: #131812;
@@ -320,7 +320,7 @@ footer {
     margin-bottom: 32px;
   }
   .cover strong,
-  .cards article:last-child strong {
+  .cards article.gameboy strong {
     font-size: 10vw;
   }
   .cards article:first-child strong {
@@ -406,7 +406,7 @@ nav a {
 article {
   position: relative;
 }
-article a:after {
+article h3 a:after {
   content: "";
   position: absolute;
   inset: 0;
@@ -483,5 +483,202 @@ body {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+}
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+button {
+  -webkit-appearance: none;
+  appearance: none;
+}
+.arrow {
+  display: block;
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+footer .arrow {
+  display: inline-block;
+  vertical-align: -0.08em;
+  margin-left: 0.15em;
+  width: 0.8em;
+  height: 0.8em;
+}
+.pill,
+.info a,
+.actions a,
+.heading a,
+.details a,
+aside button {
+  white-space: nowrap;
+  min-height: 44px;
+  justify-content: center;
+  line-height: 1.2;
+}
+aside button {
+  min-width: 44px;
+}
+#pause {
+  height: 44px;
+  width: 44px;
+}
+#pause svg {
+  display: block;
+  margin: auto;
+}
+#pause:not(.paused) .play,
+#pause.paused .stop {
+  display: none;
+}
+.actions,
+.info div:last-child {
+  flex-wrap: wrap;
+}
+.details {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0 10px;
+  margin-top: 8px;
+}
+.details small {
+  margin: 0;
+}
+.details a {
+  position: relative;
+  z-index: 2;
+  color: var(--blue);
+  font-size: 14px;
+  gap: 5px;
+}
+.nobi .cover {
+  background: radial-gradient(
+    circle at 50% 48%,
+    #ff5b2e 0 40%,
+    #ff7044 40.5% 53%,
+    #ff865b 53.5% 66%,
+    #ffa076 66.5%
+  );
+  gap: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.nobi img {
+  border-radius: 24%;
+  width: 30%;
+  height: auto;
+}
+.nobi strong {
+  color: #141218;
+  line-height: 1.05;
+  font-weight: 850;
+}
+.tba .cover {
+  background:
+    repeating-radial-gradient(
+      ellipse at -20% 110%,
+      transparent 0 3%,
+      #cda67266 3.2% 3.45%,
+      transparent 3.6% 5%
+    ),
+    #352016;
+}
+.tba .cover:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse, #352016 0 24%, transparent 70%);
+}
+.tba strong {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  color: #f3ede1;
+}
+.myblock .cover {
+  background:
+    linear-gradient(
+      30deg,
+      #ffffff18 12%,
+      transparent 12.5% 87%,
+      #ffffff18 87.5%
+    ),
+    linear-gradient(
+      150deg,
+      #ffffff18 12%,
+      transparent 12.5% 87%,
+      #ffffff18 87.5%
+    ),
+    linear-gradient(
+        30deg,
+        #ffffff18 12%,
+        transparent 12.5% 87%,
+        #ffffff18 87.5%
+      )
+      26px 45px,
+    linear-gradient(
+        150deg,
+        #ffffff18 12%,
+        transparent 12.5% 87%,
+        #ffffff18 87.5%
+      )
+      26px 45px,
+    linear-gradient(60deg, #07226866 25%, transparent 25% 75%, #07226866 75%),
+    linear-gradient(135deg, #1357ed, #20238a);
+  background-size:
+    52px 90px,
+    52px 90px,
+    52px 90px,
+    52px 90px,
+    52px 90px,
+    cover;
+}
+@media (max-width: 760px) {
+  .info {
+    padding-block: 14px;
+    gap: 4px;
+  }
+  .info a,
+  .pill,
+  .actions a {
+    gap: 6px;
+  }
+  .info div:last-child {
+    gap: 12px;
+  }
+  .actions {
+    gap: 14px;
+  }
+  .heading a {
+    justify-content: flex-start;
+  }
+  .details {
+    margin-top: 4px;
+  }
+  footer h2 {
+    font-size: min(8.7vw, 36px);
+  }
+}
+@media (max-width: 360px) {
+  aside .pill {
+    padding-inline: 12px;
+  }
+  .info div:last-child {
+    gap: 9px;
+  }
+}
+
+@media (min-width: 761px) {
+  .cards article {
+    display: flex;
+    flex-direction: column;
+  }
+  .details {
+    margin-top: auto;
+    padding-top: 8px;
   }
 }

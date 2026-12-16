@@ -131,7 +131,7 @@ export function animate(art, control) {
     frame = 0;
     if (!lost && !paused && visible && !document.hidden)
       frame = requestAnimationFrame(draw);
-    control.textContent = paused ? "▶" : "Ⅱ";
+    control.classList.toggle("paused", paused);
     control.setAttribute(
       "aria-label",
       document.documentElement.lang === "en"
