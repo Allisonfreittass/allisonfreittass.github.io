@@ -555,14 +555,11 @@ aside button {
   gap: 5px;
 }
 .nobi .cover {
-  background: radial-gradient(
-    circle at 50% 48%,
-    #ff5b2e 0 40%,
-    #ff7044 40.5% 53%,
-    #ff865b 53.5% 66%,
-    #ffa076 66.5%
-  );
-  gap: 12px;
+  background:
+    radial-gradient(ellipse 95% 52% at 80% 132%, #86c55e 99%, transparent 100%),
+    radial-gradient(ellipse 90% 52% at 5% 122%, #a6d880 99%, transparent 100%),
+    linear-gradient(#a9dcf5, #eefbff);
+  gap: 14px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -570,11 +567,14 @@ aside button {
 }
 .nobi img {
   border-radius: 24%;
-  width: 30%;
+  width: 36%;
   height: auto;
+  box-shadow:
+    0 10px 22px #24534226,
+    0 0 0 2px #ffffffa6;
 }
 .nobi strong {
-  color: #141218;
+  color: #173e35;
   line-height: 1.05;
   font-weight: 850;
 }
