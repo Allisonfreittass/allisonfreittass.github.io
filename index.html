@@ -16,11 +16,13 @@
     <meta property="og:type" content="website" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="styles.css?v=projects-3" />
+    <link rel="stylesheet" href="styles.css?v=gallery-1" />
   </head>
-  <body>
+  <body id="inicio">
     <header>
-      <strong class="brand">af<span>.</span></strong>
+      <a class="brand" href="#inicio" aria-label="Allison Freitas"
+        >af<span>.</span></a
+      >
       <nav>
         <a class="" href="#visao"
           ><span class="text" data-en="Projects">Projetos</span></a
@@ -44,7 +46,12 @@
       <section class="hero">
         <div class="left">
           <div class="role">
-            <em></em>
+            <img
+              src="allison.jpg"
+              alt="Allison Freitas"
+              width="50"
+              height="50"
+            />
             <span class="text" data-en="SOFTWARE ENGINEER"
               >ENGENHEIRO DE SOFTWARE</span
             >
@@ -78,7 +85,7 @@
               download
               href="Allison_Freitas_Engenheiro_Software_CV_PT.pdf"
               id="cv"
-              ><span class="text" data-en="Résumé">Currículo</span>
+              ><span class="text" data-en="Résumé PDF">Currículo PDF</span>
               <svg
                 width="18"
                 height="18"
@@ -185,8 +192,7 @@
           <a
             class=""
             href="https://github.com/Allisonfreittass?tab=repositories"
-            ><span class="text" data-en="GitHub repositories"
-              >Repositórios no GitHub</span
+            ><span class="text" data-en="More on GitHub">Mais no GitHub</span
             ><svg
               class="arrow"
               aria-hidden="true"
@@ -203,10 +209,32 @@
           ></a>
         </div>
         <div class="cards">
-          <article>
-            <div class="cover" aria-hidden="true">
-              <canvas></canvas><strong>V.I.S.A.O.</strong>
-            </div>
+          <article class="visao">
+            <button
+              class="preview"
+              type="button"
+              aria-haspopup="dialog"
+              data-pt="Chat do V.I.S.A.O. · Protótipo de interface"
+              data-en-caption="V.I.S.A.O. chat · Interface prototype"
+              data-project="V.I.S.A.O."
+            >
+              <img src="screens/visao.png" alt="" loading="lazy" /><span
+                class="zoom"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="M15 15l6 6M6.5 10h7M10 6.5v7" /></svg></span
+              ><span class="text sr" data-en="Enlarge V.I.S.A.O. preview"
+                >Ampliar tela de V.I.S.A.O.</span
+              >
+            </button>
             <h3>
               <a class="" href="https://github.com/Allisonfreittass/visao"
                 >V.I.S.A.O.<svg
@@ -232,12 +260,34 @@
                 mesmo quando o modelo de linguagem muda.</span
               >
             </p>
-            <small>Python　 FastAPI　 PostgreSQL</small>
+            <small>Python · FastAPI · PostgreSQL</small>
           </article>
-          <article>
-            <div class="cover" aria-hidden="true">
-              <canvas></canvas><strong>Auris</strong>
-            </div>
+          <article class="auris">
+            <button
+              class="preview"
+              type="button"
+              aria-haspopup="dialog"
+              data-pt="Auris · Transcrição e resumo de uma chamada"
+              data-en-caption="Auris · Call transcript and summary"
+              data-project="Auris"
+            >
+              <img src="screens/auris.png" alt="" loading="lazy" /><span
+                class="zoom"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="M15 15l6 6M6.5 10h7M10 6.5v7" /></svg></span
+              ><span class="text sr" data-en="Enlarge Auris preview"
+                >Ampliar tela de Auris</span
+              >
+            </button>
             <h3>
               <a class="" href="https://github.com/Allisonfreittass/AURIS"
                 >Auris<svg
@@ -263,12 +313,34 @@
                 resume a conversa e prepara o e-mail de retorno.</span
               >
             </p>
-            <small>Electron　 React　 Python</small>
+            <small>Electron · React · Python</small>
           </article>
           <article class="gameboy">
-            <div class="cover" aria-hidden="true">
-              <canvas></canvas><strong>GAME BOY</strong>
-            </div>
+            <button
+              class="preview"
+              type="button"
+              aria-haspopup="dialog"
+              data-pt="Emulador em execução · Teste dmg-acid2 de Matt Currie"
+              data-en-caption="Emulator output · dmg-acid2 test by Matt Currie"
+              data-project="Game Boy"
+            >
+              <img src="screens/gameboy.png" alt="" loading="lazy" /><span
+                class="zoom"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="M15 15l6 6M6.5 10h7M10 6.5v7" /></svg></span
+              ><span class="text sr" data-en="Enlarge Game Boy preview"
+                >Ampliar tela de Game Boy</span
+              >
+            </button>
             <h3>
               <a class="" href="https://github.com/Allisonfreittass/gameboy"
                 >Game Boy<svg
@@ -294,16 +366,36 @@
                 da CPU SM83 validados.</span
               >
             </p>
-            <small>Go　 Ebitengine</small>
+            <small>Go · Ebitengine</small>
           </article>
           <article class="nobi">
-            <img
-              class="cover poster"
-              src="covers/nobi.png"
-              width="1020"
-              height="750"
-              alt=""
-            />
+            <button
+              class="preview"
+              type="button"
+              aria-haspopup="dialog"
+              data-pt="Nobi · Página inicial e metas diárias"
+              data-en-caption="Nobi · Homepage and daily goals"
+              data-project="Nobi"
+              data-extra="https://github.com/Allisonfreittass/nobi"
+              data-label="GitHub"
+            >
+              <img src="screens/nobi.png" alt="" loading="lazy" /><span
+                class="zoom"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="M15 15l6 6M6.5 10h7M10 6.5v7" /></svg></span
+              ><span class="text sr" data-en="Enlarge Nobi preview"
+                >Ampliar tela de Nobi</span
+              >
+            </button>
             <h3>
               <a href="https://nobi-three.vercel.app/"
                 >Nobi<svg
@@ -329,33 +421,36 @@
                 de desafios com amigos.</span
               >
             </p>
-            <div class="details">
-              <small>React · Node.js · MongoDB</small
-              ><a href="https://github.com/Allisonfreittass/nobi"
-                >GitHub<svg
-                  class="arrow"
-                  aria-hidden="true"
-                  viewBox="0 0 20 20"
-                  width="18"
-                  height="18"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M4 16 16 4M5 4h11v11" /></svg
-              ></a>
-            </div>
+            <small>React · Node.js · MongoDB</small>
           </article>
           <article class="tba">
-            <img
-              class="cover poster"
-              src="covers/tba.png"
-              width="1020"
-              height="750"
-              alt=""
-            />
+            <button
+              class="preview"
+              type="button"
+              aria-haspopup="dialog"
+              data-pt="TBA Origem · Demonstração do acompanhamento de amostras"
+              data-en-caption="TBA Origem · Sample tracking demo"
+              data-project="TBA Origem"
+              data-extra="https://tbahouse.com.br/"
+              data-label="TBA House"
+            >
+              <img src="screens/tba.png" alt="" loading="lazy" /><span
+                class="zoom"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="M15 15l6 6M6.5 10h7M10 6.5v7" /></svg></span
+              ><span class="text sr" data-en="Enlarge TBA Origem preview"
+                >Ampliar tela de TBA Origem</span
+              >
+            </button>
             <h3>
               <a href="https://tbaorigem.com.br/"
                 >TBA Origem<svg
@@ -381,33 +476,36 @@
                 a equipe de retomar o contato pelo WhatsApp.</span
               >
             </p>
-            <div class="details">
-              <small>CRM · WhatsApp</small
-              ><a href="https://tbahouse.com.br/"
-                >TBA House<svg
-                  class="arrow"
-                  aria-hidden="true"
-                  viewBox="0 0 20 20"
-                  width="18"
-                  height="18"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M4 16 16 4M5 4h11v11" /></svg
-              ></a>
-            </div>
+            <small>CRM · WhatsApp</small>
           </article>
           <article class="myblock">
-            <img
-              class="cover poster"
-              src="covers/myblock.png"
-              width="1020"
-              height="750"
-              alt=""
-            />
+            <button
+              class="preview"
+              type="button"
+              aria-haspopup="dialog"
+              data-pt="MyBlock · Cadastro de imóvel em ambiente local"
+              data-en-caption="MyBlock · Property listing form running locally"
+              data-project="MyBlock"
+              data-extra="https://github.com/Allisonfreittass/myblock-frontend"
+              data-label="Front-end"
+            >
+              <img src="screens/myblock.png" alt="" loading="lazy" /><span
+                class="zoom"
+                ><svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  aria-hidden="true"
+                >
+                  <circle cx="10" cy="10" r="7" />
+                  <path d="M15 15l6 6M6.5 10h7M10 6.5v7" /></svg></span
+              ><span class="text sr" data-en="Enlarge MyBlock preview"
+                >Ampliar tela de MyBlock</span
+              >
+            </button>
             <h3>
               <a href="https://github.com/Allisonfreittass/myblock-backend"
                 >MyBlock<svg
@@ -433,24 +531,7 @@
                 registram pagamentos e aplicam multas por atraso.</span
               >
             </p>
-            <div class="details">
-              <small>Solidity · Vue · Node.js</small
-              ><a href="https://github.com/Allisonfreittass/myblock-frontend"
-                >Front-end<svg
-                  class="arrow"
-                  aria-hidden="true"
-                  viewBox="0 0 20 20"
-                  width="18"
-                  height="18"
-                  fill="none"
-                  stroke="currentColor"
-                  stroke-width="1.8"
-                  stroke-linecap="round"
-                  stroke-linejoin="round"
-                >
-                  <path d="M4 16 16 4M5 4h11v11" /></svg
-              ></a>
-            </div>
+            <small>Solidity · Vue · Node.js</small>
           </article>
         </div>
       </section>
@@ -469,42 +550,52 @@
                 >Engenheiro full-stack · mar 2025 – hoje</span
               ></small
             >
-            <ul>
-              <li>
-                <span
-                  class="text"
-                  data-en="I maintain two production REST APIs, connect the platform to ERP systems through webhooks and trace failures across APIs and databases."
-                  >Sou responsável por duas APIs REST em produção. Integro a
-                  plataforma a ERPs por meio de webhooks e investigo falhas
-                  entre APIs e bancos de dados.</span
+            <p>
+              <span
+                class="text"
+                data-en="I run two production REST APIs and built three automation workflows with n8n and language models."
+                >Mantenho duas APIs REST em produção e implementei três fluxos
+                de automação com n8n e modelos de linguagem.</span
+              >
+            </p>
+            <details>
+              <summary>
+                <span class="text" data-en="Engineering responsibilities"
+                  >Responsabilidades técnicas</span
                 >
-              </li>
-              <li>
-                <span
-                  class="text"
-                  data-en="I shipped three automation workflows using n8n and language models to reduce manual work."
-                  >Coloquei em produção três fluxos de automação com n8n e
-                  modelos de linguagem para reduzir tarefas manuais.</span
-                >
-              </li>
-              <li>
-                <span
-                  class="text"
-                  data-en="I build Node.js services and React dashboards. I also deploy and run applications on Cloudflare Workers and Pages."
-                  >Desenvolvo serviços em Node.js e painéis em React. Também
-                  publico e opero aplicações no Cloudflare Workers e
-                  Pages.</span
-                >
-              </li>
-            </ul>
+              </summary>
+              <ul>
+                <li>
+                  <span
+                    class="text"
+                    data-en="I connect ERP systems through webhooks and trace failures across APIs and databases."
+                    >Integro a plataforma a ERPs por meio de webhooks e
+                    investigo falhas entre APIs e bancos de dados.</span
+                  >
+                </li>
+                <li>
+                  <span
+                    class="text"
+                    data-en="I build Node.js services and React dashboards and deploy them with Cloudflare Workers and Pages."
+                    >Desenvolvo serviços em Node.js e painéis em React. Também
+                    publico e opero aplicações no Cloudflare Workers e
+                    Pages.</span
+                  >
+                </li>
+              </ul>
+            </details>
           </section>
           <section class="entry">
             <h3>Alignerr</h3>
-            <small
-              ><span class="text" data-en="AI training · Freelance"
-                >Treinamento de IA · Freelance</span
-              ></small
-            >
+            <small>Freelance</small>
+            <p>
+              <span
+                class="text"
+                data-en="I worked as an independent contractor on AI model training projects for Alignerr."
+                >Trabalhei como freelancer no treinamento de modelos de
+                inteligência artificial para a Alignerr.</span
+              >
+            </p>
           </section>
         </div>
       </section>
@@ -543,7 +634,15 @@
       </section>
       <section class="experience" id="sobre">
         <h2>
-          <span class="text" data-en="About me">Sobre mim</span><span>.</span>
+          <span class="text" data-en="About me">Sobre mim</span><span>.</span
+          ><img
+            class="portrait"
+            width="156"
+            height="156"
+            src="allison.jpg"
+            alt="Allison Freitas"
+            loading="lazy"
+          />
         </h2>
         <div>
           <p>
@@ -559,6 +658,25 @@
         </div>
       </section>
     </main>
+    <dialog aria-labelledby="caption">
+      <form method="dialog">
+        <button class="close" aria-label="Fechar / Close">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <path d="M5 5l14 14M19 5 5 19" />
+          </svg>
+        </button>
+      </form>
+      <div class="viewer"><img alt="" /></div>
+      <p id="caption"></p>
+      <div class="resources"><a id="project"></a><a id="extra"></a></div>
+    </dialog>
     <footer id="contato">
       <a href="mailto:allisonfreittass@gmail.com"
         ><h2>
@@ -581,6 +699,6 @@
         <div>allisonfreittass@gmail.com</div></a
       >
     </footer>
-    <script src="main.js"></script>
+    <script src="main.js?v=gallery-1"></script>
   </body>
 </html>

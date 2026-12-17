@@ -175,33 +175,8 @@ h2 {
   grid-template-columns: repeat(3, 1fr);
   gap: 3.5vw 1.6vw;
 }
-.cover {
-  position: relative;
-  display: grid;
-  place-items: center;
-  aspect-ratio: 1.36;
-  border-radius: 17px;
-  overflow: hidden;
-}
 canvas {
-  width: 100%;
-  height: 100%;
   position: absolute;
-}
-.cover strong {
-  z-index: 1;
-  color: white;
-  font-size: 2.5vw;
-  letter-spacing: -0.055em;
-}
-.cards article:first-child strong {
-  font-size: 1.8vw;
-  letter-spacing: 0.16em;
-}
-.cards article.gameboy strong {
-  font: italic 900 2.7vw Arial;
-  letter-spacing: -0.08em;
-  color: #131812;
 }
 h3 {
   font-size: 26px;
@@ -319,13 +294,6 @@ footer {
   article {
     margin-bottom: 32px;
   }
-  .cover strong,
-  .cards article.gameboy strong {
-    font-size: 10vw;
-  }
-  .cards article:first-child strong {
-    font-size: 6vw;
-  }
   .experience div,
   footer div {
     margin-top: 22px;
@@ -405,14 +373,6 @@ nav a {
 }
 article {
   position: relative;
-}
-article h3 a:after {
-  content: "";
-  position: absolute;
-  inset: 0;
-}
-article:hover h3 {
-  color: var(--blue);
 }
 footer a {
   width: 100%;
@@ -510,7 +470,6 @@ footer .arrow {
 .info a,
 .actions a,
 .heading a,
-.details a,
 aside button {
   white-space: nowrap;
   min-height: 44px;
@@ -536,35 +495,8 @@ aside button {
 .info div:last-child {
   flex-wrap: wrap;
 }
-.details {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0 10px;
-  margin-top: 8px;
-}
-.details small {
-  margin: 0;
-}
-.details a {
-  position: relative;
-  z-index: 2;
-  color: var(--blue);
-  font-size: 14px;
-  gap: 5px;
-}
 .cards article {
   min-width: 0;
-}
-.cover.poster {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  flex: none;
-  object-fit: contain;
-  object-position: center;
 }
 @media (max-width: 760px) {
   .info {
@@ -585,9 +517,7 @@ aside button {
   .heading a {
     justify-content: flex-start;
   }
-  .details {
-    margin-top: 4px;
-  }
+
   footer h2 {
     font-size: min(8.7vw, 36px);
   }
@@ -605,10 +535,6 @@ aside button {
   .cards article {
     display: flex;
     flex-direction: column;
-  }
-  .details {
-    margin-top: auto;
-    padding-top: 8px;
   }
 }
 .entry + .entry {
@@ -649,4 +575,319 @@ aside button {
     padding-inline: 14px;
     margin-left: 6px;
   }
+}
+html {
+  scroll-padding-top: 84px;
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  width: 100%;
+  padding-inline: 7%;
+  background: #f8f9fbf5;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  height: 76px;
+}
+.brand {
+  gap: 0;
+}
+.role img,
+.portrait {
+  display: block;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.portrait {
+  margin-top: 28px;
+}
+.hero {
+  padding-block: 3.2vw;
+}
+.art {
+  width: 43%;
+}
+h1 {
+  font-size: 9.3vw;
+  margin-block: 1.5vw;
+}
+.actions {
+  gap: 14px;
+}
+.actions a {
+  padding: 0 22px;
+  min-height: 52px;
+  border-radius: 40px;
+}
+#cv {
+  border: 1px solid #8992a6;
+}
+#cv:hover {
+  border-color: var(--blue);
+}
+.cards {
+  row-gap: 44px;
+}
+.preview {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  aspect-ratio: 1.48;
+  padding: 0;
+  background: #e9edf6;
+  border: 1px solid #dde3ee;
+  border-radius: 17px;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+.preview img {
+  position: absolute;
+  max-width: 89%;
+  max-height: 82%;
+  width: auto;
+  height: auto;
+  box-shadow: 0 7px 20px #162f5921;
+  border-radius: 6px;
+}
+.gameboy img,
+.pixel {
+  image-rendering: pixelated;
+}
+.gameboy .preview img {
+  height: 82%;
+}
+.zoom {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #fff;
+  color: #101728;
+  border: 1px solid #d5dce9;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+}
+.preview:hover .zoom {
+  background: var(--blue);
+  color: white;
+}
+.sr {
+  position: absolute;
+  clip-path: inset(50%);
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+article h3 a {
+  display: inline-flex;
+  min-height: 44px;
+}
+article h3 {
+  margin: 12px 0 4px;
+}
+article small {
+  margin-top: auto;
+  padding-top: 16px;
+  line-height: 1.5;
+  display: block;
+}
+dialog {
+  margin: auto;
+  border: 0;
+  padding: 52px 22px 15px;
+  border-radius: 18px;
+  background: white;
+  color: inherit;
+  width: min(94vw, 1080px);
+  max-width: 96vw;
+  max-height: 94dvh;
+}
+dialog::backdrop {
+  background: #09132bd9;
+}
+dialog img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 65vh;
+  object-fit: contain;
+  margin: auto;
+}
+dialog img.pixel {
+  width: min(100%, 560px);
+}
+.close {
+  position: absolute;
+  right: 8px;
+  top: 4px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+}
+#caption {
+  font-size: 16px;
+  margin-top: 16px;
+}
+.resources {
+  display: flex;
+  gap: 24px;
+  color: var(--blue);
+}
+.resources a {
+  min-height: 44px;
+}
+[hidden] {
+  display: none !important;
+}
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 1000px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .actions a {
+    font-size: 14px;
+    padding-inline: 15px;
+    min-height: 46px;
+  }
+  .left {
+    width: 53%;
+  }
+}
+@media (max-width: 760px) {
+  header {
+    height: 64px;
+    padding-inline: 5.5%;
+  }
+  html {
+    scroll-padding-top: 68px;
+  }
+  .left {
+    width: 100%;
+  }
+  .hero {
+    padding: 23px 0 20px;
+    position: relative;
+  }
+  .role img {
+    width: 38px;
+    height: 38px;
+  }
+  h1 {
+    font-size: min(16.4vw, 104px);
+    margin: 16px 0 20px;
+  }
+  .art {
+    position: absolute;
+    width: 34%;
+    right: 0;
+    top: 70px;
+    margin: 0;
+  }
+  #pause {
+    right: -5%;
+    bottom: -10%;
+    transform: scale(0.8);
+  }
+  .actions {
+    margin-top: 17px;
+    gap: 10px;
+  }
+  .actions a {
+    font-size: 14px;
+    padding-inline: 16px;
+  }
+  .info {
+    padding-block: 5px;
+    gap: 0;
+  }
+  .info div:first-child {
+    display: none;
+  }
+  .info div:last-child {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .work {
+    padding-top: 25px;
+  }
+  .heading {
+    margin-bottom: 12px;
+  }
+  .heading a {
+    margin-top: 0;
+  }
+  h2 {
+    font-size: min(8.3vw, 42px);
+  }
+  .portrait {
+    width: 108px;
+    height: 108px;
+    margin-top: 16px;
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    row-gap: 34px;
+  }
+  article {
+    margin-bottom: 0;
+  }
+  article small {
+    padding-top: 10px;
+  }
+  dialog {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 365px) {
+  .actions a {
+    font-size: 13px;
+    padding-inline: 11px;
+  }
+  .actions {
+    gap: 7px;
+  }
+}
+@media (min-width: 560px) and (max-width: 760px) {
+  .art {
+    width: 29%;
+    top: 58px;
+  }
+  .left p {
+    max-width: 95%;
+  }
+}
+#percurso .entry p {
+  font-size: clamp(16px, 1.22vw, 21px);
+  line-height: 1.55;
+}
+summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-size: 15px;
+  padding: 12px 0;
+}
+.entry details ul {
+  margin-top: 0;
+}
+.viewer {
+  overflow: auto;
+  max-height: 65vh;
+}
+.viewer img {
+  cursor: zoom-in;
+}
+.viewer.expanded img {
+  width: var(--full-size);
+  max-height: none;
+  cursor: zoom-out;
 }
