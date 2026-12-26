@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title data-en="Serra Specialty Coffee · Product demo">
+      Serra Cafés · Demonstração de produto
+    </title>
+    <link rel="icon" href="../../favicon.svg" />
+    <link rel="stylesheet" href="../shared.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../shared.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body id="serra">
+    <header>
+      <a class="logo" href="#serra">Serra</a>
+      <nav>
+        <a href="#cafe" data-en="Our coffee">Nosso café</a>
+        <a href="#origem" data-en="Origin">Origem</a>
+        <a href="#preparo" data-en="Brewing">Preparo</a>
+      </nav>
+      <button class="bag">
+        <svg
+          width="21"
+          height="22"
+          viewBox="0 0 24 24"
+          aria-hidden="true"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.7"
+        >
+          <path d="M4.5 7h15l1 14h-17z" />
+          <path d="M8 10V6a4 4 0 0 1 8 0v4" />
+        </svg>
+        <span data-en="Bag">Sacola</span>
+        <span>(<span id="count">0</span>)</span>
+      </button>
+    </header>
+    <main>
+      <section class="hero" id="cafe">
+        <img
+          width="1672"
+          height="941"
+          src="cafe.webp"
+          alt="Pacote laranja de café Serra, 250 g"
+          data-en-alt="Orange bag of Serra coffee, 250 g"
+        />
+        <div class="copy">
+          <div class="eyebrow">
+            <svg
+              viewBox="0 0 42 22"
+              width="42"
+              height="22"
+              aria-hidden="true"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M1 20 14 5l13 15m-8-9 7-8 15 17M1 20h40M7 20l7-8 7 8"
+              /></svg
+            ><span data-en="Southern Minas • Brazil"
+              >Sul de Minas • Brasil</span
+            >
+          </div>
+          <h1>
+            <span data-en="From our hills">Da serra</span><br /><em
+              data-en="to your cup."
+              >pra sua xícara.</em
+            >
+          </h1>
+          <p
+            data-en="Brazilian specialty coffee with notes of milk chocolate, caramel and a hint of orange."
+          >
+            Café especial com notas de chocolate ao leite, caramelo e um toque
+            de laranja.
+          </p>
+          <button class="primary" data-shop>
+            <span data-en="Choose my coffee">Escolher meu café</span>
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 20 20"
+              stroke="currentColor"
+              stroke-width="1.6"
+              fill="none"
+              aria-hidden="true"
+            >
+              <path d="M2 10h16m-7-7 7 7-7 7" />
+            </svg>
+          </button>
+          <span class="price" data-en="R$ 48.00 · 250 g">R$ 48,00 · 250 g</span>
+        </div>
+      </section>
+      <section class="origin" id="origem">
+        <div class="eyebrow" data-en="01 / Origin">01 / Origem</div>
+        <div>
+          <h2 data-en="Grown in the hills of Minas Gerais.">
+            Das montanhas do Sul de Minas.
+          </h2>
+          <p
+            data-en="This Yellow Catuaí grows at 1,200 metres. The fruit dries around the bean, bringing out its sweetness. A medium roast keeps the citrus notes in balance."
+          >
+            O Catuaí Amarelo deste lote cresce a 1.200 metros de altitude. Os
+            frutos secam com a casca para realçar a doçura do grão. A torra
+            média preserva o toque cítrico.
+          </p>
+        </div>
+      </section>
+      <section id="preparo">
+        <div class="eyebrow" data-en="02 / Brewing">02 / Preparo</div>
+        <div>
+          <h2 data-en="How do you brew?">Como você prepara?</h2>
+          <details name="brew" open>
+            <summary data-en="Pour-over">Filtro de papel</summary>
+            <p
+              data-en="Use 15 g of medium-ground coffee for 250 ml of hot water. Wet the grounds, wait 30 seconds and pour the rest slowly in circles."
+            >
+              Use 15 g de café com moagem média para 250 ml de água quente.
+              Umedeça o pó, espere 30 segundos e despeje o restante em círculos,
+              aos poucos.
+            </p>
+          </details>
+          <details name="brew">
+            <summary data-en="French press">Prensa francesa</summary>
+            <p
+              data-en="Combine 18 g of coarse-ground coffee with 300 ml of hot water. Steep for four minutes and press gently."
+            >
+              Misture 18 g de café com moagem grossa em 300 ml de água quente.
+              Espere quatro minutos e abaixe o êmbolo devagar.
+            </p>
+          </details>
+          <details name="brew">
+            <summary>Espresso</summary>
+            <p
+              data-en="Start with 18 g of finely ground coffee. Aim for 36 g of espresso in 25 to 30 seconds."
+            >
+              Comece com 18 g de café com moagem fina. Busque extrair 36 g de
+              espresso em 25 a 30 segundos.
+            </p>
+          </details>
+          <button class="primary" data-shop data-en="Order this grind">
+            Comprar nessa moagem
+          </button>
+        </div>
+      </section>
+    </main>
+    <dialog aria-labelledby="title">
+      <h2 id="title"></h2>
+      <form id="config">
+        <p data-en="Yellow Catuaí · 250 g · Medium roast">
+          Catuaí Amarelo · 250 g · Torra média
+        </p>
+        <fieldset>
+          <legend data-en="How do you brew?">Como você prepara?</legend>
+          <div class="methods">
+            <label
+              ><input type="radio" name="grind" value="0" /><svg
+                aria-hidden="true"
+                width="30"
+                height="30"
+                viewBox="0 0 36 36"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <ellipse
+                  cx="18"
+                  cy="18"
+                  rx="10"
+                  ry="15"
+                  transform="rotate(35 18 18)"
+                />
+                <path d="M26 6c-13 3-3 19-16 24" /></svg
+              ><span data-en="Whole beans">Em grãos</span></label
+            ><label
+              ><input type="radio" name="grind" value="1" checked /><svg
+                aria-hidden="true"
+                width="30"
+                height="30"
+                viewBox="0 0 36 36"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M3 5h30L22 22h-8zM8 23h20M11 26h14v5H11zM11 9l5 9m7-9-4 9"
+                /></svg
+              ><span data-en="Pour-over">Filtro de papel</span></label
+            ><label
+              ><input type="radio" name="grind" value="2" /><svg
+                aria-hidden="true"
+                width="30"
+                height="30"
+                viewBox="0 0 36 36"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M6 9h20v22H6zM26 12h3q3 0 3 3v6q0 3-3 3h-3M4 9h22M16 3v15M12 3h8M9 18h14M7 26h18"
+                /></svg
+              ><span data-en="French press">Prensa</span></label
+            ><label
+              ><input type="radio" name="grind" value="3" /><svg
+                aria-hidden="true"
+                width="30"
+                height="30"
+                viewBox="0 0 36 36"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+              >
+                <path
+                  d="M4 12h21v6c0 5-4 9-9 9h-3c-5 0-9-4-9-9zM25 14h3a4 4 0 0 1 0 8h-4M3 31h26M12 8V4m6 4V4"
+                /></svg
+              ><span data-en="Espresso">Espresso</span></label
+            >
+          </div>
+          <div class="suggestion" aria-live="polite">
+            <b id="grind"></b>
+            <p id="recipe"></p>
+          </div>
+        </fieldset>
+        <div class="row">
+          <span data-en="Bags">Pacotes</span>
+          <div class="step">
+            <button
+              type="button"
+              id="minus"
+              aria-label="Diminuir"
+              data-en-label="Decrease"
+            >
+              −</button
+            ><output id="qty">1</output
+            ><button
+              type="button"
+              id="plus"
+              aria-label="Aumentar"
+              data-en-label="Increase"
+            >
+              +
+            </button>
+          </div>
+        </div>
+        <button class="primary">
+          <span data-en="Add to bag">Adicionar à sacola</span>
+          <span id="amount"></span>
+        </button>
+      </form>
+      <div id="cart" hidden>
+        <div id="items"></div>
+        <div class="row" id="total">
+          Total <strong aria-live="polite"></strong>
+        </div>
+        <button class="primary" id="checkout" data-en="Simulate checkout">
+          Simular compra
+        </button>
+        <button class="more" data-shop data-en="Choose coffee">
+          Escolher café
+        </button>
+      </div>
+      <p
+        id="success"
+        hidden
+        data-en="Your simulated order is complete. No payment or personal information was collected."
+      >
+        Simulação concluída. Nenhum valor foi cobrado e nenhum dado pessoal foi
+        coletado.
+      </p>
+    </dialog>
+  </body>
+</html>

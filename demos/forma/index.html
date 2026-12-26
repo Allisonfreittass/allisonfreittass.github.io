@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title data-en="Forma Architecture · Company demo">
+      Forma Arquitetura · Demonstração de empresa
+    </title>
+    <link rel="icon" href="../../favicon.svg" />
+    <link rel="stylesheet" href="../shared.css" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="../shared.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body id="forma">
+    <main>
+      <section id="projetos" aria-label="Projetos" data-en-label="Projects">
+        <div class="photos">
+          <img
+            src="vale.webp"
+            alt="Casa térrea entre árvores com espelho d’água"
+            data-en-alt="A single-storey woodland home by a reflecting pool"
+          />
+          <img
+            src="cedro.webp"
+            alt="Sala de estar com teto de madeira e vista para a cidade"
+            data-en-alt="Living room with a timber ceiling and city views"
+            class="inactive"
+          />
+        </div>
+        <header>
+          <a class="logo" href="#projetos"
+            ><svg
+              width="45"
+              height="42"
+              viewBox="0 0 45 42"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path
+                d="M0 42V15L25 0v9L9 19v23zm14 0V22L43 4v10L23 27v15zm14 0V30l15-10v10l-6 4v8z"
+              />
+            </svg>
+            <span
+              >Forma<small data-en="Architecture">Arquitetura</small></span
+            ></a
+          >
+          <nav>
+            <a href="#projetos" data-en="Projects">Projetos</a>
+            <a href="#escritorio" data-en="Studio">Escritório</a>
+            <button class="quote">
+              <span data-en="Request a quote">Pedir orçamento</span
+              ><span aria-hidden="true">↗</span>
+            </button>
+          </nav>
+        </header>
+        <div class="project">
+          <div aria-live="polite" aria-atomic="true">
+            <div class="info">
+              <span id="position">01 / 02</span
+              ><span id="category" data-en="Residential">Residencial</span>
+            </div>
+            <h1>Casa do Vale</h1>
+            <p id="location">Gonçalves, MG &nbsp; / &nbsp; 2025</p>
+            <button class="see-project">
+              <span data-en="Explore project">Conhecer projeto</span
+              ><span aria-hidden="true">↗</span>
+            </button>
+          </div>
+          <div class="arrows">
+            <button
+              aria-label="Projeto anterior"
+              data-en-label="Previous project"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+                aria-hidden="true"
+              >
+                <path d="M10 4 2 12l8 8M2 12h20" />
+              </svg>
+            </button>
+            <button aria-label="Próximo projeto" data-en-label="Next project">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.4"
+                aria-hidden="true"
+              >
+                <path d="M10 4 2 12l8 8M2 12h20" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="escritorio">
+        <div class="label" data-en="The studio">O escritório</div>
+        <div>
+          <h2 data-en="We design around the way you live.">
+            A forma de morar vem antes da planta.
+          </h2>
+          <p
+            data-en="Based in Belo Horizonte, our studio designs homes, renovations and interiors across Minas Gerais. We start with a conversation about your routines, the site and your budget."
+          >
+            Somos um escritório de arquitetura em Belo Horizonte. Projetamos
+            casas, reformas e interiores em Minas Gerais. Começamos com uma
+            conversa sobre sua rotina, o lugar e o orçamento disponível.
+          </p>
+          <button class="quote dark">
+            <span data-en="Request a quote">Pedir orçamento</span
+            ><span aria-hidden="true">↗</span>
+          </button>
+        </div>
+      </section>
+    </main>
+    <dialog aria-labelledby="name" id="details">
+      <img src="vale.webp" alt="" id="detail-photo" />
+      <div class="detail-copy">
+        <p class="label" id="specs"></p>
+        <h2 id="name"></h2>
+        <p id="concept"></p>
+        <button class="quote dark" id="inspire">
+          <span data-en="Use as inspiration">Usar como referência</span> ↗
+        </button>
+      </div>
+    </dialog>
+    <dialog aria-labelledby="title" id="request">
+      <h2 id="title" data-en="Your project">Seu projeto</h2>
+      <div id="example" hidden>
+        <img src="vale.webp" alt="" />
+        <div><small data-en="Inspiration">Referência</small><b></b></div>
+        <button id="unlink" data-en="Remove">Remover</button>
+      </div>
+      <form>
+        <p data-en="Simulate a quote request. Your details stay on this page.">
+          Simule um pedido de orçamento. Os dados ficam apenas nesta página.
+        </p>
+        <label
+          ><span data-en="Service">Serviço</span
+          ><select name="service">
+            <option data-en="Residential architecture">
+              Arquitetura residencial
+            </option>
+            <option data-en="Renovation">Reforma</option>
+            <option data-en="Interior design">Design de interiores</option>
+          </select></label
+        >
+        <label
+          ><span data-en="Approximate area (m²)">Área aproximada (m²)</span
+          ><input
+            type="number"
+            min="1"
+            max="100000"
+            placeholder="120"
+            required
+            name="area"
+        /></label>
+        <label
+          ><span data-en="What would you like to change?"
+            >O que você tem em mente?</span
+          >
+          <textarea
+            rows="3"
+            placeholder="Quero integrar a cozinha à sala…"
+            data-en-placeholder="I would like an open kitchen and living room…"
+            maxlength="360"
+            required
+            name="idea"
+          ></textarea>
+        </label>
+        <button class="quote dark">
+          <span data-en="Preview request">Ver solicitação</span> →
+        </button>
+      </form>
+      <section id="summary" hidden>
+        <p class="label" data-en="Request summary">Resumo da solicitação</p>
+        <h3></h3>
+        <p id="idea"></p>
+        <p data-en="Simulation complete. No information was sent.">
+          Simulação concluída. Nenhuma informação foi enviada.
+        </p>
+        <a class="quote dark" id="download" download="forma-projeto.txt"
+          ><span data-en="Download brief">Baixar resumo</span> ↓</a
+        >
+        <button class="revise" data-en="Edit request">
+          Editar solicitação
+        </button>
+      </section>
+    </dialog>
+  </body>
+</html>

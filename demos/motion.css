@@ -1,0 +1,21 @@
+.film-control {
+  position: absolute;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff95;
+  border-radius: 50%;
+  background: #0c151db3;
+  color: white;
+  display: grid;
+  place-items: center;
+  z-index: 2;
+  right: 20px;
+  bottom: 20px;
+}
+.film-control:hover {
+  background: #101512;
+}
+.film-control[data-state="playing"] .play-film,
+.film-control[data-state="paused"] .stop-film {
+  display: none;
+}

@@ -1,0 +1,335 @@
+body {
+  background: #f4f2eb;
+  color: #252a23;
+  --gutter: 5.5vw;
+}
+#projetos {
+  position: relative;
+  isolation: isolate;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: clamp(560px, calc(100svh - var(--bar)), 78vw);
+  padding: 0 var(--gutter) 5vw;
+}
+.photos,
+.photos::after,
+.photos img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.photos {
+  z-index: -1;
+  background: #272f2b;
+}
+.photos::after {
+  content: "";
+  background:
+    linear-gradient(
+      180deg,
+      #0c120ea6,
+      transparent 32%,
+      transparent 49%,
+      #090c0abc 100%
+    ),
+    linear-gradient(45deg, #0e1410a8, transparent 46%);
+}
+.photos img {
+  object-fit: cover;
+  transition: opacity 0.65s;
+}
+.photos img.inactive {
+  opacity: 0;
+}
+header,
+header nav,
+.logo,
+.project,
+.arrows,
+.info,
+.quote {
+  display: flex;
+  align-items: center;
+}
+header {
+  justify-content: space-between;
+  min-height: clamp(96px, 9vw, 155px);
+  border-bottom: 1px solid #ffffff63;
+}
+.logo {
+  font-size: 38px;
+  letter-spacing: -0.065em;
+  font-weight: 560;
+  gap: 13px;
+  line-height: 0.95;
+}
+.logo small {
+  display: block;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 0.205em;
+  margin-top: 6px;
+}
+header nav {
+  gap: clamp(24px, 3.6vw, 70px);
+  font-size: clamp(15px, 1.25vw, 21px);
+}
+header nav a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+.quote,
+.arrows button {
+  border: 1px solid #ffffffa6;
+  border-radius: 45px;
+  transition: 0.2s;
+}
+.quote {
+  padding: 0.85em 1.34em;
+  gap: 1em;
+  min-height: 44px;
+}
+.quote:hover,
+.arrows button:hover {
+  background: #f4f2eb;
+  color: #24271f;
+}
+.project {
+  justify-content: space-between;
+  align-items: end;
+}
+.info,
+.label {
+  text-transform: uppercase;
+  font-size: clamp(12px, 1.1vw, 16px);
+  letter-spacing: 0.135em;
+  font-weight: 550;
+}
+.info {
+  gap: 20px;
+}
+.info::after {
+  content: "";
+  height: 1px;
+  width: 55px;
+  background: #ffffffa6;
+  order: 1;
+}
+#category {
+  order: 2;
+}
+h1 {
+  font-size: clamp(64px, 8vw, 166px);
+  letter-spacing: -0.07em;
+  font-weight: 410;
+  line-height: 1.04;
+  margin: 0.16em 0 0.14em -0.05em;
+}
+#location {
+  font-size: clamp(17px, 1.5vw, 27px);
+  letter-spacing: -0.02em;
+}
+.arrows {
+  gap: 12px;
+}
+.arrows button {
+  width: clamp(52px, 5.2vw, 84px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+}
+.arrows svg {
+  width: 44%;
+}
+.arrows button:last-child svg {
+  transform: rotate(180deg);
+}
+#escritorio {
+  display: grid;
+  grid-template-columns: 32% 1fr;
+  padding: 8vw var(--gutter);
+  align-items: baseline;
+}
+h2 {
+  font-weight: 450;
+  letter-spacing: -0.06em;
+  font-size: clamp(42px, 5vw, 90px);
+  line-height: 1.05;
+  max-width: 18ch;
+}
+#escritorio p {
+  max-width: 52ch;
+  font-size: clamp(18px, 1.55vw, 28px);
+  margin: 1.4em 0;
+  line-height: 1.65;
+  letter-spacing: -0.02em;
+}
+.dark {
+  background: #252a23;
+  color: white;
+  border-color: #252a23;
+}
+dialog {
+  background: #f4f2eb;
+  border-radius: 6px;
+}
+dialog h2 {
+  font-size: 38px;
+  margin-bottom: 18px;
+}
+dialog label,
+dialog h3,
+dialog button.dark {
+  display: block;
+  margin-top: 20px;
+  font-weight: 600;
+}
+dialog input,
+dialog textarea,
+dialog select {
+  display: block;
+  background: none;
+  border: 0;
+  border-bottom: 1px solid #a8aca3;
+  width: 100%;
+  padding: 9px 0;
+  border-radius: 0;
+  resize: vertical;
+  font-weight: 400;
+}
+#idea {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  margin: 10px 0 24px;
+}
+@media (max-width: 720px) {
+  #projetos {
+    min-height: max(520px, calc(92svh - var(--bar)));
+    padding-bottom: 32px;
+  }
+  header {
+    min-height: 86px;
+  }
+  header nav a {
+    display: none;
+  }
+  .logo {
+    font-size: 29px;
+    gap: 8px;
+  }
+  .logo small {
+    font-size: 8px;
+  }
+  .logo svg {
+    width: 31px;
+  }
+  header .quote {
+    font-size: 13px;
+    gap: 6px;
+    padding: 10px 13px;
+  }
+  .project {
+    display: block;
+  }
+  .arrows {
+    margin-top: 28px;
+  }
+  h1 {
+    font-size: 11.5vw;
+    margin: 0.36em 0 0.27em;
+  }
+  #escritorio {
+    display: block;
+    padding-block: 54px;
+  }
+  #escritorio h2 {
+    margin-top: 28px;
+  }
+}
+.see-project {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font-size: 16px;
+  margin-top: 16px;
+  min-height: 44px;
+  border-bottom: 1px solid #ffffffa6;
+}
+.see-project:hover {
+  border-color: white;
+}
+#details {
+  width: min(730px, 92vw);
+  padding: 0;
+}
+#details .dismiss {
+  background: #f4f2eb;
+  border-radius: 50%;
+}
+#detail-photo {
+  width: 100%;
+  max-height: 42svh;
+  object-fit: cover;
+}
+.detail-copy {
+  padding: clamp(23px, 3vw, 42px);
+}
+#details h2 {
+  margin: 12px 0 20px;
+  font-size: clamp(30px, 4vw, 54px);
+}
+#specs {
+  font-size: 12px;
+}
+#example {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  margin-bottom: 15px;
+  border-block: 1px solid #c5c3bc;
+}
+#example img {
+  width: 70px;
+  height: 56px;
+  object-fit: cover;
+}
+#example b {
+  display: block;
+  letter-spacing: -0.025em;
+}
+#example button,
+.revise {
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  min-height: 44px;
+}
+#example button {
+  margin-left: auto;
+}
+#download {
+  margin: 20px 0 8px;
+  width: fit-content;
+}
+@media (max-width: 420px) {
+  #example img {
+    width: 52px;
+    height: 52px;
+  }
+  #example b {
+    font-size: 14px;
+  }
+  #details .quote {
+    padding: 12px 16px;
+  }
+  .see-project {
+    margin-top: 12px;
+  }
+  .arrows {
+    margin-top: 18px;
+  }
+}

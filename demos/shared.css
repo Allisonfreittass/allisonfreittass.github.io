@@ -1,0 +1,166 @@
+@font-face {
+  font-family: DM;
+  src: url(../dm-sans-latin-wght-normal.woff2);
+  font-weight: 100 1000;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  --bar: 46px;
+}
+body,
+h1,
+h2,
+h3,
+p,
+figure,
+fieldset,
+ul {
+  margin: 0;
+}
+body {
+  font:
+    450 16px/1.45 DM,
+    system-ui,
+    sans-serif;
+}
+button,
+a,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+a {
+  text-decoration: none;
+}
+button,
+select,
+summary {
+  cursor: pointer;
+}
+button {
+  border: 0;
+  background: none;
+  padding: 0;
+}
+button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+svg,
+img {
+  display: block;
+}
+svg {
+  flex-shrink: 0;
+}
+[hidden] {
+  display: none !important;
+}
+:focus-visible {
+  outline: 3px solid #428bff;
+  outline-offset: 3px;
+}
+.demo-bar {
+  background: #101117;
+  color: white;
+  height: var(--bar);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4%;
+  font:
+    550 14px/1.1 DM,
+    sans-serif;
+  position: relative;
+  z-index: 10;
+}
+.demo-bar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.demo-bar a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.demo-bar span {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #d0d1dc;
+  font-weight: 450;
+  white-space: nowrap;
+}
+.demo-bar svg {
+  width: 16px;
+  height: 16px;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  fill: none;
+}
+.demo-bar a:last-child svg {
+  transform: rotate(180deg);
+}
+dialog {
+  padding: clamp(22px, 4vw, 40px);
+  border: 0;
+  color: inherit;
+  width: min(500px, 94vw);
+  max-height: 92dvh;
+  overscroll-behavior: contain;
+}
+dialog::backdrop {
+  background: #09081199;
+  backdrop-filter: blur(5px);
+}
+body:has(dialog[open]) {
+  overflow: hidden;
+}
+.dismiss {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  font: 400 30px/1 DM;
+  width: 44px;
+  height: 44px;
+  display: grid;
+  place-items: center;
+}
+@media (max-width: 690px) {
+  .demo-bar {
+    font-size: 13px;
+    padding-inline: 4%;
+  }
+  .demo-bar a {
+    gap: 6px;
+  }
+  .demo-bar span {
+    font-size: 12px;
+  }
+  .demo-bar span i {
+    display: none;
+  }
+}
+@media (max-width: 380px) {
+  .demo-bar span {
+    display: none;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

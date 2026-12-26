@@ -4,7 +4,7 @@
     <title>Allison Freitas | Engenheiro de software</title>
     <meta
       name="description"
-      content="Portfólio de Allison Freitas, desenvolvedor full-stack na F2 Tecnologia. APIs, integrações com ERPs e agentes de IA."
+      content="Portfólio de Allison Freitas, desenvolvedor full-stack na F2 Tecnologia. Sites, aplicativos, APIs, integrações e agentes de IA. Explore demonstrações interativas."
     />
     <link rel="canonical" href="https://allisonfreittass.github.io/" />
     <link rel="icon" href="favicon.svg" />
@@ -16,14 +16,18 @@
     <meta property="og:type" content="website" />
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="stylesheet" href="styles.css?v=gallery-1" />
+    <link rel="stylesheet" href="styles.css?v=demos-2" />
+    <link rel="stylesheet" href="demos/motion.css" />
   </head>
   <body id="inicio">
     <header>
-      <a class="brand" href="#inicio" aria-label="Allison Freitas"
+      <a class="brand" href="#inicio" aria-label="af. — Allison Freitas"
         >af<span>.</span></a
       >
-      <nav>
+      <nav id="menu">
+        <a href="#demos"
+          ><span class="text" data-en="Sites &amp; apps">Sites e apps</span></a
+        >
         <a class="" href="#visao"
           ><span class="text" data-en="Projects">Projetos</span></a
         ><a class="" href="#percurso"
@@ -41,6 +45,24 @@
           ><span class="text" data-en="Contact">Contato</span></a
         >
       </aside>
+      <button
+        id="toggle-menu"
+        type="button"
+        aria-controls="menu"
+        aria-expanded="false"
+      >
+        <span class="sr text" data-en="Navigation">Navegação</span>
+        <svg
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          stroke="currentColor"
+          stroke-width="2"
+          aria-hidden="true"
+        >
+          <path d="M2 8h20M2 16h20" />
+        </svg>
+      </button>
     </header>
     <main>
       <section class="hero">
@@ -60,14 +82,14 @@
           <p>
             <span
               class="text"
-              data-en="I’m a full-stack developer at F2 Tecnologia. I build APIs, integrate systems and explore how AI agents remember past conversations."
-              >Sou desenvolvedor full-stack na F2 Tecnologia. Crio APIs, integro
-              sistemas e exploro a memória de agentes de IA.</span
+              data-en="I’m a full-stack developer at F2 Tecnologia. I build websites and apps, integrate systems and explore AI agents."
+              >Sou desenvolvedor full-stack na F2 Tecnologia. Crio sites e
+              aplicativos, integro sistemas e pesquiso agentes de IA.</span
             >
           </p>
           <div class="actions">
-            <a class="pill" href="#visao"
-              ><span class="text" data-en="View projects">Ver projetos</span
+            <a class="pill" href="#demos"
+              ><span class="text" data-en="Explore demos">Ver demos</span
               ><svg
                 class="arrow"
                 aria-hidden="true"
@@ -181,6 +203,202 @@
           ></a>
         </div>
       </div>
+      <section id="demos" aria-labelledby="demo-title">
+        <div class="heading">
+          <div>
+            <h2 id="demo-title">
+              <span class="text" data-en="Sites &amp; apps">Sites e apps</span
+              ><span>.</span>
+            </h2>
+            <p>
+              <span
+                class="text"
+                data-en="Try a store, an architecture studio website and a running app."
+                >Teste uma loja, um site de arquitetura e um app de
+                corrida.</span
+              >
+            </p>
+          </div>
+          <a
+            href="mailto:allisonfreittass@gmail.com?subject=Projeto"
+            class="contact-demo"
+            ><span class="text" data-en="Discuss a project"
+              >Falar sobre um projeto</span
+            ><svg
+              aria-hidden="true"
+              class="arrow"
+              viewBox="0 0 20 20"
+              width="18"
+              height="18"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M4 16 16 4M5 4h11v11" /></svg
+          ></a>
+        </div>
+        <div class="demo-grid">
+          <a class="demo-link" href="demos/serra/index.html" data-slug="serra">
+            <div class="demo-image">
+              <img
+                loading="lazy"
+                width="1200"
+                height="750"
+                src="demos/serra/capa.webp"
+                alt=""
+              />
+            </div>
+            <div class="demo-label">
+              <div>
+                <small class="text" data-en="Online store">Loja virtual</small>
+                <h3>Serra Cafés</h3>
+              </div>
+              <span class="open-demo"
+                ><span class="text" data-en="Visit store">Ver loja</span
+                ><svg
+                  aria-hidden="true"
+                  class="arrow"
+                  viewBox="0 0 20 20"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 16 16 4M5 4h11v11" /></svg
+              ></span>
+            </div>
+            <p>
+              <span
+                class="text"
+                data-en="Choose how you brew and find the right grind for your coffee."
+                >Escolha o método de preparo e descubra a moagem ideal para o
+                seu café.</span
+              >
+            </p>
+          </a>
+          <a class="demo-link" href="demos/forma/index.html" data-slug="forma">
+            <div class="demo-image">
+              <img
+                loading="lazy"
+                width="1200"
+                height="750"
+                src="demos/forma/capa.webp"
+                alt=""
+              />
+            </div>
+            <div class="demo-label">
+              <div>
+                <small class="text" data-en="Business website"
+                  >Site institucional</small
+                >
+                <h3>Forma Arquitetura</h3>
+              </div>
+              <span class="open-demo"
+                ><span class="text" data-en="Visit studio">Ver projetos</span
+                ><svg
+                  aria-hidden="true"
+                  class="arrow"
+                  viewBox="0 0 20 20"
+                  width="18"
+                  height="18"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.7"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M4 16 16 4M5 4h11v11" /></svg
+              ></span>
+            </div>
+            <p>
+              <span
+                class="text"
+                data-en="Choose a project as inspiration and draft a quote request."
+                >Escolha um projeto como referência e monte um pedido de
+                orçamento.</span
+              >
+            </p>
+          </a>
+          <div class="run-feature">
+            <div class="run-clip">
+              <video
+                muted
+                loop
+                playsinline
+                preload="none"
+                aria-hidden="true"
+                poster="demos/ritmo/atleta.webp"
+                src="demos/ritmo/corrida.mp4"
+              ></video>
+            </div>
+            <a
+              class="demo-link"
+              href="demos/ritmo/index.html"
+              data-slug="ritmo"
+            >
+              <div class="run-copy">
+                <small class="text" data-en="Running app">App de corrida</small>
+                <h3>
+                  <svg
+                    viewBox="0 0 38 26"
+                    aria-hidden="true"
+                    fill="currentColor"
+                  >
+                    <path
+                      d="M0 26 13 0h7L7 26zm11 0L24 0h7L18 26zm11 0L33 4l4 7-8 15z"
+                    /></svg
+                  >Ritmo
+                </h3>
+                <p>
+                  <span
+                    class="text"
+                    data-en="Set a distance, start your run and see how close you are to your weekly goal."
+                    >Escolha a distância, dê a largada e veja quanto falta para
+                    bater sua meta semanal.</span
+                  >
+                </p>
+                <span class="try-run"
+                  ><span class="text" data-en="Try the app">Testar o app</span
+                  ><svg
+                    aria-hidden="true"
+                    viewBox="0 0 20 20"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    fill="none"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    width="18"
+                    height="18"
+                  >
+                    <path d="M4 16 16 4M5 4h11v11" /></svg
+                ></span>
+              </div>
+            </a>
+            <button
+              type="button"
+              class="film-control"
+              aria-label="Pausar vídeo"
+              hidden
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 20 20"
+                aria-hidden="true"
+                fill="currentColor"
+              >
+                <path class="stop-film" d="M5 3h3.6v14H5zm6.4 0H15v14h-3.6z" />
+                <path class="play-film" d="M5 2.5 17 10 5 17.5z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
       <section class="work" id="visao">
         <div id="colecao"></div>
         <div class="heading">
@@ -704,6 +922,7 @@
         <div>allisonfreittass@gmail.com</div></a
       >
     </footer>
-    <script src="main.js?v=gallery-1"></script>
+    <script src="main.js?v=demos-2"></script>
+    <script src="demos/motion.js"></script>
   </body>
 </html>

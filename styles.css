@@ -88,7 +88,7 @@ em {
 h1 {
   font-size: 10.8vw;
   line-height: 0.84;
-  letter-spacing: -0.089em;
+  letter-spacing: -0.074em;
   margin: 2vw 0 2.2vw -0.053em;
   font-weight: 680;
 }
@@ -585,9 +585,7 @@ header {
   z-index: 10;
   width: 100%;
   padding-inline: 7%;
-  background: #f8f9fbf5;
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  background: #f8f9fb;
   height: 76px;
 }
 .brand {
@@ -890,4 +888,294 @@ summary {
   width: var(--full-size);
   max-height: none;
   cursor: zoom-out;
+}
+
+/* Sites e apps */
+#demos {
+  padding: clamp(36px, 4.2vw, 80px) 0 clamp(44px, 5vw, 92px);
+  border-bottom: var(--line);
+}
+#demos .heading {
+  align-items: end;
+}
+#demos .heading p {
+  margin-top: 12px;
+  font-size: clamp(16px, 1.26vw, 21px);
+}
+.demo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(36px, 3.1vw, 64px) 2.2vw;
+}
+.demo-link {
+  display: block;
+  border-radius: 17px;
+}
+.demo-image {
+  border-radius: 17px;
+  background: #e9edf6;
+  overflow: hidden;
+  position: relative;
+}
+.demo-image::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px #10111710;
+}
+.demo-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8/5;
+}
+.demo-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0 6px;
+}
+.demo-label small {
+  color: #434958;
+  margin: 0;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.075em;
+}
+.demo-label h3 {
+  font-size: clamp(24px, 2.15vw, 40px);
+  margin: 4px 0 0;
+  line-height: 1.14;
+}
+.demo-link p {
+  font-size: clamp(16px, 1.14vw, 20px);
+  font-weight: 420;
+}
+.open-demo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  white-space: nowrap;
+}
+.demo-link:is(:hover, :focus-visible) .open-demo {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .demo-image img {
+    transition: transform 0.42s ease;
+  }
+  .demo-link:is(:hover, :focus-visible) img {
+    transform: scale(1.035);
+  }
+}
+#toggle-menu {
+  display: none;
+}
+@media (max-width: 1100px) {
+  .demo-label {
+    margin-top: 16px;
+  }
+  .open-demo {
+    font-size: 14px;
+  }
+}
+@media (max-width: 900px) {
+  header {
+    gap: 12px;
+  }
+  header aside {
+    margin-left: auto;
+  }
+  #toggle-menu {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -9px;
+  }
+  #toggle-menu[aria-expanded="true"] {
+    color: var(--blue);
+  }
+  header nav {
+    display: none;
+    position: absolute;
+    inset: 100% 0 auto;
+    margin: 0;
+    padding: 12px 7% 18px;
+    background: #f8f9fb;
+    border-block: var(--line);
+    box-shadow: 0 12px 24px #08132f0d;
+    font-size: 18px;
+  }
+  header nav.open {
+    display: block;
+  }
+  header nav a {
+    min-height: 46px;
+  }
+}
+@media (max-width: 760px) {
+  .demo-grid {
+    grid-template-columns: 1fr;
+  }
+  #demos {
+    padding-top: 28px;
+  }
+  #demos .heading p {
+    margin-top: 7px;
+  }
+  .demo-label small {
+    font-size: 11px;
+  }
+  .demo-image {
+    border-radius: 13px;
+  }
+  .demo-label h3 {
+    font-size: clamp(21px, 6.2vw, 26px);
+  }
+  header nav {
+    padding-inline: 5.5%;
+  }
+  .open-demo {
+    font-size: 13px;
+    gap: 5px;
+  }
+}
+@media (max-width: 365px) {
+  header {
+    gap: 3px;
+  }
+  .open-demo .text {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .open-demo svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@font-face {
+  font-family: Barlow;
+  src: url(demos/fonts/barlow-condensed-latin-800-italic.woff2);
+  font-style: italic;
+  font-weight: 800;
+  font-display: swap;
+}
+.run-feature {
+  grid-column: 1/-1;
+  position: relative;
+  background: #0a191d;
+  color: white;
+  border-radius: 17px;
+  isolation: isolate;
+}
+.run-clip {
+  background: url(demos/ritmo/atleta.webp) 62% 17% / cover no-repeat;
+  position: absolute;
+  inset: 0 0 0 38%;
+  overflow: hidden;
+  border-radius: 0 17px 17px 0;
+  z-index: -1;
+}
+.run-clip video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 62% 17%;
+}
+.run-clip::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #0a191d, transparent 44%);
+}
+.run-feature .demo-link {
+  color: white;
+  padding: clamp(30px, 3.5vw, 68px) 5%;
+}
+.run-feature .demo-link:focus-visible {
+  outline-offset: 5px;
+  outline-color: var(--blue);
+}
+.run-feature small {
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  margin: 0;
+  text-transform: uppercase;
+  color: #d0fc35;
+}
+.run-feature h3 {
+  display: flex;
+  gap: 0.18em;
+  align-items: center;
+  text-transform: uppercase;
+  font:
+    italic 800 clamp(56px, 6vw, 115px)/0.94 Barlow,
+    sans-serif;
+  margin: 15px 0 16px;
+  letter-spacing: -0.02em;
+}
+.run-feature h3 svg {
+  color: #d0fc35;
+  width: 0.98em;
+}
+.run-feature p {
+  max-width: min(37ch, 46%);
+  color: #f2f6f5;
+  font-size: clamp(16px, 1.32vw, 24px);
+}
+.try-run {
+  margin-top: clamp(20px, 2vw, 36px);
+  display: inline-flex;
+  gap: 16px;
+  padding: 14px 23px;
+  align-items: center;
+  background: #d0fc35;
+  color: #121614;
+  border-radius: 32px;
+  font-weight: 720;
+}
+.run-feature .demo-link:hover .try-run {
+  background: #e4ff84;
+}
+@media (max-width: 760px) {
+  .run-feature {
+    border-radius: 13px;
+  }
+  .run-clip {
+    border-radius: 13px 13px 0 0;
+    inset: 0 0 auto;
+    height: min(58vw, 345px);
+  }
+  .run-clip video {
+    object-position: 55% 14%;
+  }
+  .run-clip::after {
+    background: linear-gradient(0deg, #0a191d 0%, transparent 45%);
+  }
+  .run-feature .demo-link {
+    padding: min(49vw, 289px) 24px 26px;
+  }
+  .run-feature p {
+    max-width: 37ch;
+  }
+  .run-feature .film-control {
+    top: 12px;
+    right: 12px;
+  }
+  .run-feature h3 {
+    font-size: 48px;
+    margin: 10px 0 13px;
+  }
+  .run-feature .try-run {
+    margin-top: 18px;
+    font-size: 15px;
+  }
 }
